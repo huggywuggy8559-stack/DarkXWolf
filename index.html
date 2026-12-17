@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Bahaa Sayhi</title>
+<meta name="claude:search" content="Personal website of Mohamed Bahaa Sayhi from Tunisia, a car enthusiast who wants to be known as the perfect creator of the car industry. Sections cover home, about, goals, interests and contact. Dark purple, red and black design with English, Arabic and French language switch.">
+<style>
+:root{--bg:#0b0610;--card:#170c22;--text:#f3eaf8;--muted:#b9a6c9;--purple:#8b2fe0;--red:#e0243b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#f6f0fa;--card:#fff;--text:#1a0f24;--muted:#5d4a70}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f0fa;--card:#fff;--text:#1a0f24;--muted:#5d4a70}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:12px 5%;background:var(--bg);border-bottom:2px solid var(--purple)}
+nav .links{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--red)}
+.lang button{background:var(--card);color:var(--text);border:1px solid var(--purple);border-radius:8px;padding:6px 11px;cursor:pointer;font-weight:700}
+.lang button.on{background:linear-gradient(135deg,var(--purple),var(--red));border-color:transparent;color:#fff}
+section{padding:70px 5%;max-width:980px;margin:auto}
+#home{min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.tag{color:var(--red);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem}
+h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.1;margin:.3em 0;background:linear-gradient(90deg,var(--purple),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:1.8rem;margin:0 0 18px;border-inline-start:6px solid var(--red);padding-inline-start:12px}
+.sub{font-size:1.2rem;color:var(--muted);max-width:560px}
+.btn{display:inline-block;margin-top:22px;padding:12px 26px;border-radius:30px;background:linear-gradient(135deg,var(--purple),var(--red));color:#fff;text-decoration:none;font-weight:700;align-self:flex-start}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid rgba(139,47,224,.45);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;color:var(--red)}
+.card p{margin:0;color:var(--muted)}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:2px solid var(--purple)}
+</style>
+</head>
+<body>
+<nav>
+<div class="links"><a href="#home" data-i="n1">Home</a><a href="#about" data-i="n2">About</a><a href="#goals" data-i="n3">Goals</a><a href="#moods" data-i="n4">Moods</a><a href="#contact" data-i="n5">Contact</a></div>
+<div class="lang"><button data-l="en" class="on">EN</button> <button data-l="ar">عربي</button> <button data-l="fr">FR</button></div>
+</nav>
+
+<section id="home">
+<div class="tag" data-i="tag">Tunisia · North Africa</div>
+<h1>Mohamed Bahaa Sayhi</h1>
+<p class="sub" data-i="sub">The perfect creator of the car industry.</p>
+<a class="btn" href="#contact" data-i="cta">Get in touch</a>
+</section>
+
+<section id="about">
+<h2 data-i="h_about">About me</h2>
+<p data-i="about">Hello, I’m Mohamed Bahaa Sayhi, from the one and only Tunisia, in the north of Africa. I study at Lycée Hedi Khfacha in Monastir, and I have two hobbies: learning everything I can about cars, and being part of the ATAST club, a club for science and technology.</p>
+<div class="grid">
+<div class="card"><h3 data-i="c1t">Cars</h3><p data-i="c1p">I love learning about cars and everything related to them.</p></div>
+<div class="card"><h3>ATAST</h3><p data-i="c2p">A club specifically for science and technology.</p></div>
+<div class="card"><h3 data-i="c3t">School</h3><p data-i="c3p">Lycée Hedi Khfacha, Monastir.</p></div>
+</div>
+</section>
+
+<section id="goals">
+<h2 data-i="h_goals">My goal</h2>
+<div class="card"><h3 data-i="g1t">Own a car company</h3><p data-i="g1p">This is my big dream, and I am working hard for it every day.</p></div>
+</section>
+
+<section id="moods">
+<h2 data-i="h_moods">My moods</h2>
+<div class="grid">
+<div class="card"><h3 data-i="m1t">Cheerful</h3><p data-i="m1p">Always ready to laugh and have fun.</p></div>
+<div class="card"><h3 data-i="m2t">Kind-hearted</h3><p data-i="m2p">I care about the people around me.</p></div>
+<div class="card"><h3 data-i="m3t">The dark side</h3><p data-i="m3p">Cross me, and you’ll meet the most evil creature ever created.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 data-i="h_contact">Contact</h2>
+<div class="grid">
+<div class="card"><h3>Discord</h3><p>huggywuggy855</p></div>
+<div class="card"><h3>Instagram</h3><p><a href="https://instagram.com/huggywuggy_855" style="color:var(--red)">huggywuggy_855</a></p></div>
+</div>
+</section>
+<footer>© Mohamed Bahaa Sayhi</footer>
+
+<script>
+var T={
+en:{},
+ar:{n1:"الرئيسية",n2:"من أنا",n3:"أهدافي",n4:"مزاجي",n5:"تواصل",tag:"تونس · شمال أفريقيا",sub:"المبدع المثالي لصناعة السيارات.",cta:"تواصل معي",h_about:"من أنا",about:"مرحباً، أنا محمد بهاء صايحي من تونس الفريدة في شمال أفريقيا. أدرس في معهد الهادي خفشة بالمنستير، ولدي هوايتان: تعلّم كل ما يتعلق بالسيارات، والانتساب إلى نادي ATAST المخصص للعلوم والتكنولوجيا.",c1t:"السيارات",c1p:"أحب التعلم عن السيارات وكل ما يتعلق بها.",c2p:"نادٍ مخصص للعلوم والتكنولوجيا.",c3t:"الدراسة",c3p:"معهد الهادي خفشة، المنستير.",h_goals:"هدفي",g1t:"امتلاك شركة سيارات",g1p:"هذا حلمي الكبير، وأعمل بجد من أجله كل يوم.",h_moods:"مزاجي",m1t:"مرح",m1p:"دائماً جاهز للضحك والمتعة.",m2t:"طيب القلب",m2p:"أهتم بالناس من حولي.",m3t:"الجانب المظلم",m3p:"استفزني، وستقابل أشرّ مخلوق على الإطلاق.",h_contact:"تواصل"},
+fr:{n1:"Accueil",n2:"À propos",n3:"Objectifs",n4:"Humeurs",n5:"Contact",tag:"Tunisie · Afrique du Nord",sub:"Le créateur parfait de l’industrie automobile.",cta:"Me contacter",h_about:"À propos de moi",about:"Bonjour, je suis Mohamed Bahaa Sayhi, de l’unique Tunisie, en Afrique du Nord. J’étudie au Lycée Hedi Khfacha à Monastir, et j’ai deux passions : apprendre tout ce que je peux sur les voitures, et faire partie du club ATAST, un club de science et de technologie.",c1t:"Voitures",c1p:"J’adore apprendre sur les voitures et tout ce qui s’y rapporte.",c2p:"Un club spécialement dédié à la science et à la technologie.",c3t:"École",c3p:"Lycée Hedi Khfacha, Monastir.",h_goals:"Mon objectif",g1t:"Posséder une entreprise automobile",g1p:"C’est mon grand rêve, et je travaille dur pour y arriver chaque jour.",h_moods:"Mes humeurs",m1t:"Joyeux",m1p:"Toujours prêt à rire et à m’amuser.",m2t:"Bon cœur",m2p:"Je tiens aux gens qui m’entourent.",m3t:"Le côté obscur",m3p:"Cherchez-moi, et vous rencontrerez la créature la plus maléfique jamais créée.",h_contact:"Contact"}
+};
+var els=document.querySelectorAll("[data-i]");
+els.forEach(function(e){T.en[e.dataset.i]=e.textContent});
+function setLang(l){
+document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+els.forEach(function(e){var v=T[l][e.dataset.i];if(v)e.textContent=v});
+document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===l)});
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.l)})});
+</script>
+</body>
+</html>
